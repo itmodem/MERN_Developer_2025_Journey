@@ -1,0 +1,6 @@
+@tailwind base; 
+@tailwind components; 
+.btn{
+    @apply text-white bg-red-600 rounded-lg font-semibold  py-1 px-2 ml-3 mt-3 
+}
+@tailwind utilities;
